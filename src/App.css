@@ -1,0 +1,26 @@
+body{
+  background-color: black;
+  color: white;
+}
+
+.parentCont{
+  display: flex;
+  justify-content: center;
+
+}
+
+.trashBtn{
+  padding: 10px;
+  width: 50px;
+}
+
+.todoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  padding: 5px;
+  background-color: #fff;
+  color: #000;
+  border-radius: 5px;
+}
